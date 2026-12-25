@@ -1,0 +1,18 @@
+{
+  "competition": "u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd",
+  "title": "Empty Mug, 3 PM: The Refill Text",
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "entry": "It's 3 PM. You just sipped air out of me twice on camera to look thoughtful. Please refill me. I wasn't fired in a kiln to be a prop.",
+  "chars": 133,
+  "bytes": 133,
+  "limit_chars": 159,
+  "deterministic": true,
+  "judge_criteria_notes": [
+    "Explicit 3 PM timestamp, empty desk mug perspective (sipped air out of me), and direct refill plea in SMS cadence.",
+    "One unified comedic beat connecting fake-sipping air on camera to being reduced to a prop despite surviving a kiln.",
+    "Clean everyday office humor safe to read over any coworker's shoulder.",
+    "Dramatic, slightly desperate ceramic mug voice.",
+    "133 characters / 133 UTF-8 bytes, well inside the 159-character gate."
+  ]
+}
